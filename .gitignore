@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+
+# Environment variables
+# Ignorar todos os arquivos .env
+.env*
+# Exceto .env.development
+!.env.development
+
+# Pastas 
+auth_info/
+boletos/*
+# Mas NÃO ignorar esse arquivo específico
+!boletos/boleto_example_dateNow.png
+
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diretórios do Puppeteer (cache e downloads)
+.puppeteer_cache/
+
+# Diretórios do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Pastas geradas pelo build (caso tenha)
+dist/
+build/
+
+# Outros arquivos temporários
+*.tmp
+*.temp
+
+# VSCode settings
+.vscode/
